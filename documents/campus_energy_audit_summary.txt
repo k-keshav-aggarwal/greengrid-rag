@@ -1,0 +1,28 @@
+Campus Energy Audit Summary — Sample Reference Document (for demo purposes only)
+
+Section 1: Scope
+This summary covers a walkthrough energy audit of hostel blocks, classrooms, and common
+areas, focused on identifying low-cost efficiency improvements alongside longer-term
+recommendations such as rooftop solar.
+
+Section 2: Key Findings
+Common-area lighting in corridors and stairwells was found running continuously
+regardless of occupancy, with a mix of older fluorescent tube fixtures and a smaller
+number of LED retrofits. Ceiling fans in classrooms and hostel rooms were predominantly
+standard-efficiency models. Several water heaters in hostel bathrooms lacked timers and
+were found running outside peak usage hours.
+
+Section 3: Recommended Actions (Low Cost)
+Install occupancy sensors in stairwells and corridors. Replace remaining fluorescent
+tube fixtures with LED equivalents. Add timers to bathroom water heaters so they only
+operate during defined usage windows.
+
+Section 4: Recommended Actions (Medium Cost)
+Phase in 5-star BLDC ceiling fans in hostel rooms and classrooms as existing fans reach
+end of life. Evaluate inverter air conditioners for any centrally cooled spaces.
+
+Section 5: Recommended Actions (Longer Term)
+Evaluate rooftop solar installation on hostel blocks with suitable roof area and
+sanctioned load, applying under the institutional/Group category of the rooftop solar
+subsidy scheme. Combine this with the lighting and fan upgrades above to reduce the
+overall electrical load the solar system needs to offset.

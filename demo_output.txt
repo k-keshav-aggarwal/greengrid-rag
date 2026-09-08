@@ -1,0 +1,87 @@
+Indexed 18 chunks from 3 source documents.
+
+==============================================================================
+
+Q1: Is my hostel block eligible for a rooftop solar subsidy, and what documents do I need?
+
+Retrieved 3 relevant chunk(s):
+  - [0.435] campus_energy_audit_summary.txt | Section 5: Recommended Actions (Longer Term)
+  - [0.409] rooftop_solar_subsidy_scheme.txt | Preamble
+  - [0.224] campus_energy_audit_summary.txt | Section 1: Scope
+
+Answer:
+Here's what the indexed documents say:
+
+• Evaluate rooftop solar installation on hostel blocks with suitable roof area and sanctioned load, applying under the institutional/Group category of the rooftop solar subsidy scheme.
+• Rooftop Solar Subsidy Scheme — Sample Reference Guide (for demo purposes only)
+• This summary covers a walkthrough energy audit of hostel blocks, classrooms, and common areas, focused on identifying low-cost efficiency improvements alongside longer-term recommendations such as rooftop solar.
+
+Sources:
+  [1] campus_energy_audit_summary.txt — Section 5: Recommended Actions (Longer Term)
+  [2] rooftop_solar_subsidy_scheme.txt — Preamble
+  [3] campus_energy_audit_summary.txt — Section 1: Scope
+
+==============================================================================
+
+Q2: What's the difference in electricity use between a standard ceiling fan and a 5-star BLDC fan?
+
+Retrieved 3 relevant chunk(s):
+  - [0.372] appliance_star_rating_guide.txt | Section 2: Ceiling Fans
+  - [0.160] campus_energy_audit_summary.txt | Section 4: Recommended Actions (Medium Cost)
+  - [0.143] appliance_star_rating_guide.txt | Section 3: Air Conditioners
+
+Answer:
+Here's what the indexed documents say:
+
+• 5-star rated BLDC (Brushless DC motor) ceiling fans consume roughly 28-35 watts for similar airflow, cutting fan-related electricity use by more than half.
+• Phase in 5-star BLDC ceiling fans in hostel rooms and classrooms as existing fans reach end of life.
+• 5-star split air conditioners use inverter compressor technology, which adjusts cooling output to actual demand rather than cycling on and off at full power.
+
+Sources:
+  [1] appliance_star_rating_guide.txt — Section 2: Ceiling Fans
+  [2] campus_energy_audit_summary.txt — Section 4: Recommended Actions (Medium Cost)
+  [3] appliance_star_rating_guide.txt — Section 3: Air Conditioners
+
+==============================================================================
+
+Q3: What did the campus energy audit recommend for common-area lighting?
+
+Retrieved 3 relevant chunk(s):
+  - [0.418] campus_energy_audit_summary.txt | Preamble
+  - [0.213] campus_energy_audit_summary.txt | Section 1: Scope
+  - [0.162] campus_energy_audit_summary.txt | Section 2: Key Findings
+
+Answer:
+Here's what the indexed documents say:
+
+• Campus Energy Audit Summary — Sample Reference Document (for demo purposes only)
+• This summary covers a walkthrough energy audit of hostel blocks, classrooms, and common areas, focused on identifying low-cost efficiency improvements alongside longer-term recommendations such as rooftop solar.
+• Common-area lighting in corridors and stairwells was found running continuously regardless of occupancy, with a mix of older fluorescent tube fixtures and a smaller number of LED retrofits.
+
+Sources:
+  [1] campus_energy_audit_summary.txt — Preamble
+  [2] campus_energy_audit_summary.txt — Section 1: Scope
+  [3] campus_energy_audit_summary.txt — Section 2: Key Findings
+
+==============================================================================
+
+Q4: Can I get a subsidy for an electric car?
+
+Retrieved 3 relevant chunk(s):
+  - [0.299] rooftop_solar_subsidy_scheme.txt | Preamble
+  - [0.156] rooftop_solar_subsidy_scheme.txt | Section 4: Application Process
+  - [0.138] campus_energy_audit_summary.txt | Section 5: Recommended Actions (Longer Term)
+
+Answer:
+Here's what the indexed documents say:
+
+• Rooftop Solar Subsidy Scheme — Sample Reference Guide (for demo purposes only)
+• Once approved, installation must be completed within 120 days, after which a net-metering inspection is conducted before the subsidy is disbursed.
+• Evaluate rooftop solar installation on hostel blocks with suitable roof area and sanctioned load, applying under the institutional/Group category of the rooftop solar subsidy scheme.
+
+Sources:
+  [1] rooftop_solar_subsidy_scheme.txt — Preamble
+  [2] rooftop_solar_subsidy_scheme.txt — Section 4: Application Process
+  [3] campus_energy_audit_summary.txt — Section 5: Recommended Actions (Longer Term)
+
+==============================================================================

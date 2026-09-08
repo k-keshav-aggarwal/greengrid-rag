@@ -1,0 +1,31 @@
+Appliance Energy Efficiency Star-Rating Guide — Sample Reference Guide (for demo purposes only)
+
+Section 1: How the Rating Works
+Appliances are rated from 1 to 5 stars based on their energy consumption per unit of
+output (for example, kWh per year for refrigerators, or kWh per hour of usage for air
+conditioners and ceiling fans). A 5-star appliance consumes noticeably less electricity
+than a 1-star appliance of the same size and category.
+
+Section 2: Ceiling Fans
+Standard ceiling fans typically consume 70-80 watts. 5-star rated BLDC (Brushless DC
+motor) ceiling fans consume roughly 28-35 watts for similar airflow, cutting fan-related
+electricity use by more than half. For hostel common areas and classrooms with fans
+running many hours a day, switching to 5-star BLDC fans has one of the fastest payback
+periods among efficiency upgrades.
+
+Section 3: Air Conditioners
+5-star split air conditioners use inverter compressor technology, which adjusts cooling
+output to actual demand rather than cycling on and off at full power. This typically
+reduces electricity consumption by 20-30% compared to a 3-star fixed-speed unit of the
+same cooling capacity.
+
+Section 4: Refrigerators
+For refrigerators, the star rating label displays the estimated annual electricity
+consumption in kWh directly on the appliance. Comparing this annual figure across models
+is more reliable than comparing star ratings alone, since rating thresholds are revised
+periodically.
+
+Section 5: Lighting
+LED lighting fixtures are the most efficient widely available option, consuming
+70-90% less electricity than incandescent bulbs and 40-50% less than compact
+fluorescent lamps (CFLs) for equivalent brightness.

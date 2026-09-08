@@ -1,0 +1,32 @@
+Rooftop Solar Subsidy Scheme — Sample Reference Guide (for demo purposes only)
+
+Section 1: Eligibility
+Residential households, group housing societies, and institutional campuses such as
+hostels or educational buildings are eligible to apply, provided the applicant owns the
+roof or holds a valid long-term lease with the property owner's written consent.
+Institutional applicants must apply under the "Group/RWA" category rather than the
+individual residential category.
+
+Section 2: Capacity Tiers and Subsidy Rates
+Systems up to 3 kilowatts (kW) fall under Tier 1 and receive the highest per-kW subsidy
+rate. Systems between 3 kW and 10 kW fall under Tier 2 with a reduced per-kW rate.
+Systems above 10 kW, common for institutional or campus installations, fall under Tier 3
+and are evaluated case by case based on available roof area and sanctioned electrical load.
+
+Section 3: Required Documents
+Applicants must submit: (a) proof of roof ownership or a lease agreement with owner
+consent, (b) a single-line electrical diagram of the proposed installation, (c) a load
+sanction letter from the local electricity distribution company, and (d) a recent
+electricity bill in the applicant's name.
+
+Section 4: Application Process
+Applications are submitted through the state renewable energy portal. After document
+verification, a technical feasibility survey is scheduled. Once approved, installation must
+be completed within 120 days, after which a net-metering inspection is conducted before
+the subsidy is disbursed.
+
+Section 5: Common Reasons for Rejection
+Incomplete ownership or consent documentation, mismatched load sanction figures, and
+missing single-line diagrams are the most frequent reasons applications are returned for
+correction. Institutional applicants are advised to confirm their sanctioned load with the
+facility department before applying.
